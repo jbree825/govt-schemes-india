@@ -1,0 +1,108 @@
+{
+ "version": 4,
+ "note": "Admin control file. Edit in the hidden Scheme Desk, export settings.json, publish it with the site and these controls apply on the public site. If this file is missing, the site uses built-in defaults.",
+ "settings": {
+  "title": "Government Schemes India | Central and State Yojana",
+  "tagline": "Government Schemes, Explained Clearly",
+  "banner": "Latest Central + Your State Schemes",
+  "footer": "Independent information guide. Not affiliated with Government of India or any state government. Verify benefit, eligibility and dates on official portal before applying.",
+  "ai": true,
+  "bannerOn": true,
+  "dark": false,
+  "saved": true,
+  "eligibility": true
+ },
+ "homepageSections": {
+  "hero": true,
+  "banner": true,
+  "quicknav": true,
+  "search": true,
+  "categories": true,
+  "states": true,
+  "eligibility": true,
+  "ai": true,
+  "mostsearched": true,
+  "who": true,
+  "mystate": true,
+  "useful": true,
+  "recent": true,
+  "moreschemes": true
+ },
+ "bannerSlides": [
+  {
+   "tag": "NEW • CENTRAL SCHEME",
+   "soft": "Central • Manufacturing",
+   "title": "CIE Manufacturing Ecosystem Scheme",
+   "text": "Rs 11,000 crore Central scheme: approved equipment and component makers can get 13% to 8% incentive on incremental sales. Check the Ministry of Heavy Industries website for the application notice.",
+   "url": "https://heavyindustries.gov.in/en/brief-overview-0",
+   "id": "cie-manufacturing-ecosystem-scheme"
+  },
+  {
+   "tag": "NEW • OPENED 18 DEC 2026",
+   "soft": "Central • Startups & Companies",
+   "title": "Semicon 2.0 Design Pillar",
+   "text": "Applications are open for Indian chip design companies: seed support, co-investment and 9% deployment-linked incentive as notified.",
+   "url": "https://ism.gov.in/",
+   "id": ""
+  },
+  {
+   "tag": "OPEN NOW • APPLY BY 31 DEC 2026",
+   "soft": "Central • Youth",
+   "title": "PM Internship Scheme",
+   "text": "Paid internship opportunity in top companies for eligible youth. Register and apply on the official PM Internship portal before the window closes.",
+   "url": "https://pminternship.mca.gov.in/",
+   "id": "pm-internship-scheme"
+  },
+  {
+   "tag": "FRESH APPLICATIONS OPEN",
+   "soft": "Central • Students",
+   "title": "PM YASASVI Scholarship 2026-27",
+   "text": "Fresh applications are open on the National Scholarship Portal for eligible OBC, EBC and DNT students. Check your state window on NSP.",
+   "url": "https://scholarships.gov.in/",
+   "id": "pm-yasasvi-scholarship"
+  },
+  {
+   "tag": "OPEN NOW",
+   "soft": "Central • Small Business",
+   "title": "PM Mudra Yojana",
+   "text": "Collateral-free loans up to Rs 20 lakh for eligible micro and small businesses, in Shishu, Kishor, Tarun and Tarun Plus categories.",
+   "url": "https://www.mudra.org.in/",
+   "id": "pm-mudra-yojana-pmmy"
+  },
+  {
+   "tag": "OPEN NOW",
+   "soft": "Central • Households",
+   "title": "PM Surya Ghar Muft Bijli Yojana",
+   "text": "Rooftop solar subsidy up to Rs 78,000 for eligible households. Apply through the national portal and track your application online.",
+   "url": "https://pmsuryaghar.gov.in/",
+   "id": "pm-surya-ghar-muft-bijli-yojana"
+  }
+ ],
+ "featuredSchemeIds": [],
+ "aiQuickPrompts": {
+  "en": [
+   "I am a student, need scholarship",
+   "I am a farmer",
+   "Woman, need business help",
+   "Senior citizen, need pension",
+   "Poor family, need house and ration",
+   "Youth, need job / skill training"
+  ],
+  "hi": [
+   "मैं छात्र हूं, छात्रवृत्ति चाहिए",
+   "मैं किसान हूं",
+   "महिला हूं, व्यवसाय के लिए मदद चाहिए",
+   "वरिष्ठ नागरिक हूं, पेंशन चाहिए",
+   "गरीब परिवार है, घर और राशन चाहिए",
+   "युवा हूं, नौकरी या कौशल प्रशिक्षण चाहिए"
+  ],
+  "hinglish": [
+   "Main student hu, scholarship chahiye",
+   "Main kisan hu",
+   "Mahila hu, business ke liye madad chahiye",
+   "Senior citizen hu, pension chahiye",
+   "Garib parivar hai, ghar aur ration chahiye",
+   "Youth hu, naukri ya skill training chahiye"
+  ]
+ }
+}
